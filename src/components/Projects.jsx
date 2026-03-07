@@ -9,6 +9,7 @@ const Projects = () => {
     { name: "Lapa Verde School - Spanish School", year: "2025", url:"https://lapaverdeschool.com/" },
     { name: "VINOVA Longevity Experts", year: "2026", url:"https://vinovacr.com" },
     { name: "Estudio Tres", year: "2026", url:"https://estudiotrescr.com" },
+     { name: "VioStar Data", year: "2026", url:"https://www.viostardata.com" }
   ];
 
   const experience = [
