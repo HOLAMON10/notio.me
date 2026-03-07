@@ -7,11 +7,13 @@ const Projects = () => {
     { name: "AICONVI - Voice Bots", year: "2025", url:"https://aiconvi.com/" },
     { name: "TaxRezo - Tax Relief Services", year: "2025",url:"https://landing.taxrezo.com" },
     { name: "Lapa Verde School - Spanish School", year: "2025", url:"https://lapaverdeschool.com/" },
-   
+    { name: "VINOVA Longevity Experts", year: "2026", url:"https://vinovacr.com" },
+    { name: "Estudio Tres", year: "2026", url:"https://estudiotrescr.com" },
   ];
 
   const experience = [
-    { name: "VIDA Software & Media", year: "2022 - Present"},    
+    { name: "VIDA Software & Media", year: "2022 - 2026"},    
+    { name: "Freelancer", year: "2026 - present"}, 
   ];
 
   const renderList = (items) => (
