@@ -14,7 +14,7 @@ const Projects = () => {
 
   const experience = [
     { name: "VIDA Software & Media", year: "2022 - 2026"},    
-    { name: "Freelancer", year: "2026 - present"}, 
+    { name: "Freelancer", year: "2026 - Present"}, 
   ];
 
   const renderList = (items) => (
